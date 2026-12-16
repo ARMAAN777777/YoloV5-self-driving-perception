@@ -1,0 +1,12 @@
+# YOLOv5 Custom Dataset Configuration for Self-Driving Perception
+# Update the paths below to match your local or Google Colab directory
+
+path: ../custom_dataset  # dataset root dir
+train: images/train      # train images (relative to 'path')
+val: images/val          # val images (relative to 'path')
+
+# Number of classes
+nc: 3
+
+# Class names (Indian road perception focus)
+names: ['car', 'bike', 'autorickshaw']
